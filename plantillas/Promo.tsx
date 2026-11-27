@@ -2,7 +2,7 @@ import React from 'react';
 import {Img, staticFile, useCurrentFrame, useVideoConfig, spring, interpolate, Easing} from 'remotion';
 import {KFCard, KFCardData} from './KFCard';
 
-/* Plantilla fija del final (27/11/2026): buscador de Kit Finder + carrusel de 4 tarjetas grandes (0,5 s cada una).
+/* Plantilla fija del final (27/11/2026): buscador de Kit Finder + carrusel de 4 tarjetas grandes (1,2 s cada una: ~1 s fija para leer precio, talla y tienda + giro).
    Sale una tarjeta en grande, gira y se va a la izquierda, y entra la siguiente desde la derecha. */
 const GREEN = '#0AB050', INK = '#16181D';
 const cl = {extrapolateLeft: 'clamp' as const, extrapolateRight: 'clamp' as const};
