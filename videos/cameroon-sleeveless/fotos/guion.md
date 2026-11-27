@@ -1,6 +1,6 @@
 # Camerún sin mangas — vídeo 6 (semana del 27/11/2026)
 
-**Estado:** pendiente de revisión de Miguel. No publicado ni programado.
+**Estado:** aprobado por Miguel el 27/11/2026; programado en Metricool.
 
 ## Guion (voz: ElevenLabs, «Lucan Rook – Energetic Male», eleven_v4)
 

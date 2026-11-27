@@ -1,6 +1,6 @@
 # Leeds United 2001-2004 — vídeo 4 (semana del 27/11/2026)
 
-**Estado:** pendiente de revisión de Miguel. No publicado ni programado. Tema sensible para la afición: solo hechos.
+**Estado:** aprobado por Miguel el 27/11/2026; programado en Metricool. Tema sensible para la afición: solo hechos.
 
 ## Guion (voz: ElevenLabs, «Lucan Rook – Energetic Male», eleven_v4, acelerada un 3 %)
 
