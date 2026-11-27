@@ -2,7 +2,7 @@ import React from 'react';
 import {Img, staticFile, useCurrentFrame, useVideoConfig, spring, interpolate, Easing} from 'remotion';
 import {KFCard, KFCardData} from './KFCard';
 
-/* Plantilla fija del final (27/11/2026): buscador de Kit Finder + carrusel de 3 tarjetas grandes.
+/* Plantilla fija del final (27/11/2026): buscador de Kit Finder + carrusel de 4 tarjetas grandes (0,5 s cada una).
    Sale una tarjeta en grande, gira y se va a la izquierda, y entra la siguiente desde la derecha. */
 const GREEN = '#0AB050', INK = '#16181D';
 const cl = {extrapolateLeft: 'clamp' as const, extrapolateRight: 'clamp' as const};
@@ -12,9 +12,9 @@ export const Promo: React.FC<{query: string; cards: KFCardData[]; start: number;
   const {durationInFrames} = useVideoConfig();
   const n = Math.max(0, Math.min(query.length, Math.floor((fr - typeAt) / 1.5)));
   const done = typeAt + query.length * 1.5;
-  const list = cards.slice(0, 3);
+  const list = cards.slice(0, 4);
   const per = (durationInFrames - cardsAt) / list.length;
-  const T = 9; // frames del giro
+  const T = 6; // frames del giro
   return <>
     <div style={{position: 'absolute', left: 70, top: 535, width: 880, display: 'flex', alignItems: 'center', gap: 22, zIndex: 2}}>
       <Img src={staticFile('img/logo.png')} style={{width: 280, transform: `scale(${pop(fr, start)})`}} />

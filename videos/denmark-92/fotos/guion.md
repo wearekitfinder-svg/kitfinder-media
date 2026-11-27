@@ -1,6 +1,6 @@
 # Dinamarca 92 — vídeo 1 (semana del 27/11/2026)
 
-**Estado:** aprobado (v4, 27/11/2026).
+**Estado:** aprobado (v4, 27/11/2026; versión final con carrusel de tarjetas: v6).
 
 ## Guion (voz: ElevenLabs, «Lucan Rook – Energetic Male», eleven_v4)
 
