@@ -1,6 +1,6 @@
 # Dinamarca 92 — vídeo 1 (semana del 27/11/2026)
 
-**Estado:** pendiente de revisión de Miguel. No publicado ni programado.
+**Estado:** aprobado (v4, 27/11/2026).
 
 ## Guion (voz: ElevenLabs, «Lucan Rook – Energetic Male», eleven_v4)
 
@@ -55,3 +55,6 @@ El gancho «Denmark were on holiday. Ten days later they won the Euros» no se s
 | 04-germany-1992-94-home.jpg | Showboat | https://www.showboat.world/products/1992-94-germany-home-football-shirt-xl-adidas-1 |
 
 La de Yugoslavia es la local de 1990-91.
+
+## Estado final
+Aprobado por Miguel el 27/11/2026 (v4). Vídeo: `videos/2026-11-27_denmark-92_v4.mp4`. Sin etiquetas de tienda sobre las fotos; las tiendas solo salen en las tarjetas de Kit Finder del final.
