@@ -10,7 +10,7 @@ export type KFCardData = {img: string; price: string; size: string; store: strin
 const G = '#1FAF6D', G800 = '#1e2530', G200 = '#e2e6ea', G100 = '#f0f2f4', G600 = '#5a6472';
 const OUT = "'Outfit', sans-serif";
 
-export const KFCard: React.FC<KFCardData & {width: number; style?: React.CSSProperties}> = ({img, price, size, store, tint = '#f2f4f6', fav = false, width, style}) => {
+export const KFCard: React.FC<KFCardData & {width: number; style?: React.CSSProperties}> = ({img, price, size, store, tint = '#ffffff', fav = false, width, style}) => {
   const k = width / 220;
   return <div style={{width, background: '#fff', border: `${Math.max(1, k)}px solid ${G200}`, borderRadius: 12 * k, overflow: 'hidden', display: 'flex', flexDirection: 'column', boxShadow: `0 ${8 * k}px ${28 * k}px rgba(0,0,0,.14)`, fontFamily: OUT, ...style}}>
     <div style={{position: 'relative', width, height: width, background: tint, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
